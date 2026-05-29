@@ -1,0 +1,11 @@
+# Make ComfyUI load LTX-2.3 weights from the RunPod network volume mount.
+# On a serverless worker the network volume is mounted at /runpod-volume.
+# download-models.sh writes the matching folder layout under there.
+runpod_volume:
+  base_path: /runpod-volume
+  checkpoints: checkpoints
+  text_encoders: text_encoders
+  clip: text_encoders
+  loras: loras
+  vae: vae
+  upscale_models: upscale_models
